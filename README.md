@@ -11,7 +11,7 @@ A complete, self-hostable status page platform for your web services, APIs, and 
 **Don't want to self-host?** [ups.dev](https://ups.dev) runs the managed version — set up a status page in under 2 minutes. Free tier included.
 
 [![License: AGPL-3.0](https://img.shields.io/badge/License-AGPL%20v3-blue.svg)](LICENSE)
-[![Ruby](https://img.shields.io/badge/Ruby-4.0.1-red.svg)](https://www.ruby-lang.org/)
+[![Ruby](https://img.shields.io/badge/Ruby-4.0.10-red.svg)](https://www.ruby-lang.org/)
 [![Rails](https://img.shields.io/badge/Rails-8.1-red.svg)](https://rubyonrails.org/)
 
 ## Why ups?
@@ -101,7 +101,7 @@ bin/kamal setup
 
 ## Tech Stack
 
-- **Ruby 4.0.1** / **Rails 8.1**
+- **Ruby 4.0.10** / **Rails 8.1**
 - **SQLite** with Solid Queue, Solid Cache, and Solid Cable
 - **Tailwind CSS** / **Turbo** / **Stimulus**
 - **Kamal** for zero-downtime deployments
