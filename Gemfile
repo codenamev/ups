@@ -1,6 +1,6 @@
 source "https://rubygems.org"
 
-ruby "4.0.1"
+ruby "4.0.10"
 
 # Bundle edge Rails instead: gem "rails", github: "rails/rails", branch: "main"
 gem "rails", "~> 8.1.2"
@@ -42,7 +42,11 @@ gem "kamal", require: false
 gem "thruster", require: false
 
 # Use Active Storage variants [https://guides.rubyonrails.org/active_storage_overview.html#transforming-images]
-gem "image_processing", "~> 1.2"
+gem "image_processing", "~> 2.2"
+# Backend for ImageProcessing::Vips. image_processing 1.x pulled this in
+# transitively; 2.0 dropped its backend deps, so declare it explicitly.
+# Left to Rails to load: it copes when libvips is missing, as on the CI runner.
+gem "ruby-vips", "~> 2.0", require: false
 
 # Email delivery via Resend API
 gem "resend"
