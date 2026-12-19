@@ -28,3 +28,18 @@ jobs:
         run: bin/rails test
         env:
           RAILS_ENV: test
+
+  audit:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Ruby
+        uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "4.0.10"
+          bundler-cache: true
+
+      - name: Audit gems for known advisories
+        run: bin/bundler-audit check --update

@@ -42,7 +42,10 @@ gem "kamal", require: false
 gem "thruster", require: false
 
 # Use Active Storage variants [https://guides.rubyonrails.org/active_storage_overview.html#transforming-images]
-gem "image_processing", "~> 1.2"
+gem "image_processing", "~> 2.2"
+# Backend for ImageProcessing::Vips. image_processing 1.x pulled this in
+# transitively; 2.0 dropped its backend deps, so declare it explicitly.
+gem "ruby-vips", "~> 2.0"
 
 # Email delivery via Resend API
 gem "resend"
