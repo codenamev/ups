@@ -45,7 +45,8 @@ gem "thruster", require: false
 gem "image_processing", "~> 2.2"
 # Backend for ImageProcessing::Vips. image_processing 1.x pulled this in
 # transitively; 2.0 dropped its backend deps, so declare it explicitly.
-gem "ruby-vips", "~> 2.0"
+# Left to Rails to load: it copes when libvips is missing, as on the CI runner.
+gem "ruby-vips", "~> 2.0", require: false
 
 # Email delivery via Resend API
 gem "resend"
